@@ -1,0 +1,5 @@
+deploy/backend/node_modules
+deploy/frontend/node_modules
+
+deploy/backend/package-lock.json
+deploy/frontend/package-lock.json

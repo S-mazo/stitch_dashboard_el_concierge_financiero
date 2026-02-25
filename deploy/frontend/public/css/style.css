@@ -1,0 +1,59 @@
+/* 
+   Style for El Concierge Financiero 
+   Realized by Samuel Mazo
+*/
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.glass-panel {
+    background: rgba(30, 41, 59, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.glass-panel-heavy {
+    background: rgba(17, 21, 34, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Custom Scrollbar for sleek look */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #101522; 
+}
+::-webkit-scrollbar-thumb {
+    background: #232c48; 
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #33416b; 
+}
+
+.timeline-dot::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.timeline-line {
+    position: absolute;
+    left: 0;
+    top: 16px;
+    bottom: -24px;
+    width: 1px;
+    background: linear-gradient(to bottom, #D4AF37 0%, rgba(212, 175, 55, 0.1) 100%);
+}
